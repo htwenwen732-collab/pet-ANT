@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="毛孩食光 Bistro — 人寵共桌的溫暖寵物友善早午餐與咖啡廳。提供人類等級手作寵物鮮食、寬敞防滑分區座位、透明入店公約與線上預約需求試算。">
+  <title>毛孩食光 Bistro｜寵物友善早午餐與咖啡廳</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- 2.1 Header / 導覽列 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="毛孩食光 Bistro 首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#8C583A"/>
+            <circle cx="11.5" cy="14" r="2.3" fill="#FAF7F2"/>
+            <circle cx="18" cy="11" r="2.4" fill="#FAF7F2"/>
+            <circle cx="24.5" cy="14" r="2.3" fill="#FAF7F2"/>
+            <path d="M18 16.5C13.8 16.5 11.2 19.6 11.2 22.7C11.2 25 13 26.5 15.2 26.5C16.3 26.5 17.2 26 18 26C18.8 26 19.7 26.5 20.8 26.5C23 26.5 24.8 25 24.8 22.7C24.8 19.6 22.2 16.5 18 16.5Z" fill="#FAF7F2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">毛孩食光 Bistro</span>
+          <span class="brand-sub">Pet-Friendly Brunch &amp; Café</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="開啟導覽選單"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a href="#rules" class="nav-link">入店公約</a></li>
+          <li><a href="#menu" class="nav-link">人寵菜單</a></li>
+          <li><a href="#spaces" class="nav-link">空間分區</a></li>
+          <li><a href="#booking" class="nav-link">交通與預約</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-primary nav-cta">預約帶毛孩用餐</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2.2 Hero（主視覺區） -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">歡迎犬貓同行・全區防滑無障礙</p>
+          <h1 id="hero-title" class="hero-title">人寵共桌的溫暖食光，讓毛孩也能自在用餐</h1>
+          <p class="hero-subtitle">嚴選人類等級手作寵物鮮食 × 寬敞防滑分區座位，給毛爸媽與毛孩最安心的週末聚會空間。</p>
+
+          <div class="hero-actions">
+            <a href="#rules" class="btn btn-primary btn-lg">查看入店公約</a>
+            <a href="#menu" class="btn btn-secondary btn-lg">瀏覽人寵菜單</a>
+          </div>
+
+          <ul class="badge-list" aria-label="餐廳友善特色">
+            <li class="feature-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              大型犬友善
+            </li>
+            <li class="feature-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              專屬寵物鮮食
+            </li>
+            <li class="feature-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              免費提供水碗與尿布墊
+            </li>
+            <li class="feature-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              鄰近公園綠地
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-figure">
+            <img
+              src="./assets/images/hero-bistro.jpg"
+              alt="陽光灑落的木質咖啡桌旁，毛孩安心趴在專用墊子上享用鮮食碗，與飼主共享早午餐時光"
+              width="720"
+              height="540"
+              loading="eager"
+            >
+            <figcaption class="hero-caption">
+              <span class="caption-tag">Human-Grade Fresh Meals</span>
+              <span>每日新鮮現做・人寵餐具嚴格分流</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.3 寵物入店公約與行前確認 -->
+    <section class="section section-alt" id="rules" aria-labelledby="rules-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">BEFORE YOU VISIT</p>
+          <h2 id="rules-heading" class="section-title">寵物入店公約與行前確認</h2>
+          <p class="section-desc">清楚透明的友善規範，讓每一位帶毛孩或不帶毛孩的朋友，都能在安全舒適的距離裡自在放鬆。</p>
+        </div>
+
+        <div class="rules-layout">
+          <div class="rules-cards">
+            <article class="rule-card">
+              <div class="rule-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 10.1 5 12 5 14a7 7 0 0 0 7 7z"/>
+                </svg>
+              </div>
+              <h3 class="card-title">入店與活動規則</h3>
+              <ul class="rule-list">
+                <li>歡迎犬、貓與小型伴侶動物（不限體型，大型犬歡迎入店）。</li>
+                <li>店內走道與公共區請繫牽繩，或使用推車、外出籠；情緒緊張或易吠叫毛孩建議備妥禮貌帶。</li>
+                <li>為維護每位賓客安全，進入餐廳前請先於門口讓毛孩適度解放並清潔足部。</li>
+              </ul>
+            </article>
+
+            <article class="rule-card">
+              <div class="rule-icon rule-icon-sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <h3 class="card-title">座位與衛生規範</h3>
+              <ul class="rule-list">
+                <li>毛孩可落地陪伴，若需上椅請務必鋪設店家免費提供的「專用隔離墊」（請勿直接坐於布面沙發）。</li>
+                <li>人寵餐具嚴格分流，店內備有清潔用品與禮貌帶，突發狀況可隨時請店員協助。</li>
+                <li>請勿以人類調味餐點直接餵食毛孩，避免造成腸胃與腎臟負擔。</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- 互動式出發前自我檢查清單 -->
+          <aside class="checklist-panel" aria-labelledby="checklist-title">
+            <div class="checklist-header">
+              <div>
+                <p class="checklist-badge">行前 10 秒快速確認</p>
+                <h3 id="checklist-title" class="card-title">出發前自我檢查清單</h3>
+              </div>
+              <button type="button" class="btn-link" id="checklist-reset">重設勾選</button>
+            </div>
+
+            <p class="checklist-hint">勾選狀態會自動保存於您的瀏覽器，重新整理也不會遺失。</p>
+
+            <div class="checklist-progress" aria-live="polite">
+              <div class="progress-meta">
+                <span id="checklist-status-text" class="progress-text">已完成 0/4 項行前確認</span>
+                <span id="checklist-count" class="progress-count">0 / 4</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="checklist-progressbar">
+                <div class="progress-fill" id="checklist-progress-fill"></div>
+              </div>
+            </div>
+
+            <ul class="checklist-items" id="preflight-checklist">
+              <li>
+                <label class="check-item">
+                  <input type="checkbox" data-check-id="leash-or-stroller">
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-label">已備妥牽繩、胸背帶或寵物推車／外出籠</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input type="checkbox" data-check-id="health-status">
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-label">已確認毛孩近期精神食慾良好、無傳染性疾病</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input type="checkbox" data-check-id="party-details">
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-label">大型犬／多隻同行已預先備註人數與毛孩數量</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input type="checkbox" data-check-id="seat-mat">
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-label">已了解上椅需鋪設店家免費提供之專用隔離墊</span>
+                </label>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.4 人寵雙菜單與分類篩選 -->
+    <section class="section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">DUAL MENU FOR HUMANS &amp; PETS</p>
+          <h2 id="menu-heading" class="section-title">人寵雙菜單</h2>
+          <p class="section-desc">飼主享受現做酸種早午餐與精品咖啡，毛孩同步品嚐無鹽無油、人類食用等級的手作鮮食。</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-tabs" role="group" aria-label="菜單分類篩選">
+            <button type="button" class="filter-tab active" data-category="all" aria-pressed="true">全部餐點</button>
+            <button type="button" class="filter-tab" data-category="brunch" aria-pressed="false">飼主早午餐</button>
+            <button type="button" class="filter-tab" data-category="drinks" aria-pressed="false">特調飲品</button>
+            <button type="button" class="filter-tab" data-category="pet-meals" aria-pressed="false">毛孩手作鮮食</button>
+            <button type="button" class="filter-tab" data-category="pet-treats" aria-pressed="false">毛孩生日點心</button>
+          </div>
+          <p class="menu-result-status" id="menu-result-status" aria-live="polite">目前顯示全部 8 道精選餐點</p>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- 飼主早午餐 -->
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-card-top">
+              <span class="menu-category-pill">飼主早午餐</span>
+              <span class="menu-price">NT$ 320</span>
+            </div>
+            <h3 class="menu-item-title">舒肥雞胸酪梨酸種吐司</h3>
+            <p class="menu-item-desc">低溫舒肥台灣雞胸、現搗完熟酪梨泥、放牧水波蛋與手工酸種麵包，搭配香烤核桃油醋生菜。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag tag-highlight">人氣招牌</li>
+              <li class="tag tag-allergen">含堅果過敏原</li>
+            </ul>
+          </article>
+
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-card-top">
+              <span class="menu-category-pill">飼主早午餐</span>
+              <span class="menu-price">NT$ 340</span>
+            </div>
+            <h3 class="menu-item-title">松露野菇歐姆蛋早午餐</h3>
+            <p class="menu-item-desc">義大利黑松露醬拌炒綜合鮮菇、滑嫩放牧鮮蛋歐姆蕾，佐迷迭香脆皮馬鈴薯與烤季節時蔬。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag">蛋奶素可</li>
+              <li class="tag">現點現做</li>
+            </ul>
+          </article>
+
+          <!-- 特調飲品 -->
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card-top">
+              <span class="menu-category-pill">特調飲品</span>
+              <span class="menu-price">NT$ 160</span>
+            </div>
+            <h3 class="menu-item-title">桂花燕麥奶拿鐵</h3>
+            <p class="menu-item-desc">中淺焙堅果調性義式濃縮，融合北歐燕麥奶與苗栗小農純天然桂花蜜，口感溫潤滑順。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag tag-sage">植物奶</li>
+              <li class="tag">無乳糖配方</li>
+            </ul>
+          </article>
+
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card-top">
+              <span class="menu-category-pill">特調飲品</span>
+              <span class="menu-price">NT$ 150</span>
+            </div>
+            <h3 class="menu-item-title">仲夏蜜桃氣泡美式</h3>
+            <p class="menu-item-desc">日曬水洗冷萃咖啡結合手熬白桃果泥與細緻氣泡水，酸甜爽口，戶外庭院席消暑推薦。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag">季節限定</li>
+              <li class="tag">微氣泡清爽</li>
+            </ul>
+          </article>
+
+          <!-- 毛孩手作鮮食 -->
+          <article class="menu-card menu-card-pet" data-category="pet-meals">
+            <div class="menu-card-top">
+              <span class="menu-category-pill pill-pet">毛孩手作鮮食</span>
+              <span class="menu-price">NT$ 180</span>
+            </div>
+            <h3 class="menu-item-title">南瓜雞肉丸子鮮食碗</h3>
+            <p class="menu-item-desc">國產去皮雞胸肉手工揉製、蒸熟栗子南瓜泥與甜脆紅蘿蔔丁，全程無鹽無油、好入口不膩口。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag tag-sage">無調味</li>
+              <li class="tag tag-highlight">人氣招牌</li>
+            </ul>
+          </article>
+
+          <article class="menu-card menu-card-pet" data-category="pet-meals">
+            <div class="menu-card-top">
+              <span class="menu-category-pill pill-pet">毛孩手作鮮食</span>
+              <span class="menu-price">NT$ 220</span>
+            </div>
+            <h3 class="menu-item-title">三文魚時蔬漢堡排</h3>
+            <p class="menu-item-desc">嚴選去刺生食級挪威鮭魚搭配清蒸青花菜與細緻山藥泥，富含天然 Omega-3 呵護毛孩皮毛。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag tag-sage">無調味</li>
+              <li class="tag tag-sage">低敏配方</li>
+            </ul>
+          </article>
+
+          <article class="menu-card menu-card-pet" data-category="pet-meals">
+            <div class="menu-card-top">
+              <span class="menu-category-pill pill-pet">毛孩手作鮮食</span>
+              <span class="menu-price">NT$ 190</span>
+            </div>
+            <h3 class="menu-item-title">溫補鴨肉燕麥粥</h3>
+            <p class="menu-item-desc">低敏去皮鴨胸肉末搭配細煮軟爛燕麥與切碎時蔬，溫和低敏、腸胃敏感與熟齡毛孩皆適用。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag tag-sage">低敏配方</li>
+              <li class="tag">好消化</li>
+            </ul>
+          </article>
+
+          <!-- 毛孩生日點心 -->
+          <article class="menu-card menu-card-pet" data-category="pet-treats">
+            <div class="menu-card-top">
+              <span class="menu-category-pill pill-pet">毛孩生日點心</span>
+              <span class="menu-price">NT$ 160</span>
+            </div>
+            <h3 class="menu-item-title">羊奶藍莓凍生日杯子蛋糕</h3>
+            <p class="menu-item-desc">寵物專用無乳糖羊奶粉、新鮮抗氧藍莓果凍與純雞肉泥蛋糕體，無糖無麵粉，附可愛小蠟燭。</p>
+            <ul class="tag-list" aria-label="餐點特色標籤">
+              <li class="tag tag-sage">無糖無麩質</li>
+              <li class="tag tag-highlight">慶生必點</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.5 用餐空間與座位分區 -->
+    <section class="section section-alt" id="spaces" aria-labelledby="spaces-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">THOUGHTFUL SEATING ZONES</p>
+          <h2 id="spaces-heading" class="section-title">用餐空間與座位分區</h2>
+          <p class="section-desc">依據毛孩的個性與體型貼心分區，全店採用防滑耐磨木紋地板，讓大型犬起身不打滑、推車轉彎不卡關。</p>
+        </div>
+
+        <div class="spaces-grid">
+          <article class="space-card">
+            <div class="space-media">
+              <img
+                src="./assets/images/space-sunlight.jpg"
+                alt="陽光落地窗共融區：寬敞走道與自然採光，柯基犬正乖巧地坐在隔離墊上陪伴主人"
+                width="640"
+                height="420"
+                loading="lazy"
+              >
+              <span class="space-zone-badge">A 區｜室內</span>
+            </div>
+            <div class="space-body">
+              <h3 class="card-title">陽光落地窗共融區</h3>
+              <p class="space-desc">桌距寬敞（保留 90cm 以上推車通道），採光柔和明亮，適合個性穩定親人、可落地休息或坐於推車內的毛孩。</p>
+              <ul class="space-specs">
+                <li><strong>動線寬度：</strong>90cm+ 無障礙推車通道</li>
+                <li><strong>推薦毛孩：</strong>親人穩定犬隻、小型至大型犬皆宜</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-media">
+              <img
+                src="./assets/images/space-quiet.jpg"
+                alt="貓咪與小型犬靜謐角：木質半隔間包廂與柔光環境，毛孩在安靜角落安心休息"
+                width="640"
+                height="420"
+                loading="lazy"
+              >
+              <span class="space-zone-badge space-badge-sage">B 區｜室內半隔間</span>
+            </div>
+            <div class="space-body">
+              <h3 class="card-title">貓咪與小型犬靜謐角</h3>
+              <p class="space-desc">遠離出入口與吧台動線，設有木質矮屏風增加安全感，專為較害羞、容易緊張怕吵的小型犬或貓咪推車打造。</p>
+              <ul class="space-specs">
+                <li><strong>空間特色：</strong>半獨立圍合、低干擾安靜角落</li>
+                <li><strong>推薦毛孩：</strong>貓咪推車、害羞怕生小型犬</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="space-card">
+            <div class="space-media">
+              <img
+                src="./assets/images/space-patio.jpg"
+                alt="綠意微風庭院席：戶外木質遮雨棚與石板庭院，鄰近綠意草皮步道"
+                width="640"
+                height="420"
+                loading="lazy"
+              >
+              <span class="space-zone-badge">C 區｜戶外遮雨棚</span>
+            </div>
+            <div class="space-body">
+              <h3 class="card-title">綠意微風庭院席</h3>
+              <p class="space-desc">緊鄰公園草皮步道與遮陽雨棚，通風涼爽，適合喜歡吹風看風景或活動力較旺盛的中大型犬（雨天視風雨狀況調整）。</p>
+              <ul class="space-specs">
+                <li><strong>空間特色：</strong>可直通公園綠地、配備戶外水盆</li>
+                <li><strong>推薦毛孩：</strong>熱愛戶外微風的中大型犬</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.6 交通資訊與模擬預約表單 -->
+    <section class="section" id="booking" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">VISIT &amp; RESERVATION</p>
+          <h2 id="booking-heading" class="section-title">交通資訊與線上預約試算</h2>
+          <p class="section-desc">確認門市營業資訊與停車位置，並快速整理您與毛孩的訂位需求摘要。</p>
+        </div>
+
+        <div class="booking-layout">
+          <!-- 左欄｜門市與停車資訊 -->
+          <div class="info-column">
+            <div class="info-card">
+              <h3 class="card-title">門市與營業資訊</h3>
+              <dl class="info-list">
+                <div class="info-row">
+                  <dt>門市地址</dt>
+                  <dd>台北市大安區青田暖街 18 號 1 樓（示範地址，鄰近大安森林公園 3 號出口步行 5 分鐘）</dd>
+                </div>
+                <div class="info-row">
+                  <dt>營業時間</dt>
+                  <dd>週三至週日 09:30 – 18:30（最後點餐 17:30）</dd>
+                </div>
+                <div class="info-row">
+                  <dt>固定公休</dt>
+                  <dd>每週一、週二公休（國定假日另行於社群公告）</dd>
+                </div>
+                <div class="info-row">
+                  <dt>消費規範</dt>
+                  <dd>每人低消一杯飲品或一份主餐；<strong>毛孩免低消</strong>，免費提供水碗、尿布墊與上椅隔離墊。</dd>
+                </div>
+                <div class="info-row">
+                  <dt>官方 LINE</dt>
+                  <dd>@maohaibistro-demo（展示用示範帳號）</dd>
+                </div>
+              </dl>
+
+              <div class="info-actions">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%AE%89%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  開啟 Google 地圖導航
+                </a>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%AE%89%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92+%E5%81%9C%E8%BB%8A%E5%A0%B4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary"
+                >
+                  查看附近停車場
+                </a>
+              </div>
+            </div>
+
+            <div class="tip-card">
+              <h4 class="tip-title">開車前往貼心提醒</h4>
+              <p>週末公園周邊車位較搶手，建議可停放於「大安森林公園地下停車場」或「建國高架橋下停車場」，步行約 4–6 分鐘即可抵達餐廳。</p>
+            </div>
+          </div>
+
+          <!-- 右欄｜帶毛孩訂位需求試算／預約表單 -->
+          <div class="form-column">
+            <form class="booking-form" id="booking-form" novalidate>
+              <div class="form-header">
+                <h3 class="card-title">帶毛孩訂位需求表單</h3>
+                <p class="form-subtitle">標示 <span class="required-mark" aria-hidden="true">*</span> 為必填欄位</p>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">聯絡人稱呼 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="contactName"
+                    placeholder="例：林小姐／王先生"
+                    autocomplete="name"
+                    required
+                  >
+                  <p class="field-error" id="error-contact-name" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-info">聯絡電話或 LINE ID <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-info"
+                    name="contactInfo"
+                    placeholder="例：@line_demo 或 0900-000-000"
+                    required
+                  >
+                  <p class="field-error" id="error-contact-info" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="booking-date">預計用餐日期 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="date" id="booking-date" name="bookingDate" required>
+                  <p class="field-error" id="error-booking-date" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="booking-time">預計用餐時段 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="booking-time" name="bookingTime" required>
+                    <option value="">請選擇時段</option>
+                    <option value="09:30（早鳥晨光場）">09:30（早鳥晨光場）</option>
+                    <option value="11:30（午間早午餐）">11:30（午間早午餐）</option>
+                    <option value="14:00（午後咖啡時光）">14:00（午後咖啡時光）</option>
+                    <option value="16:00（黃昏微風場）">16:00（黃昏微風場）</option>
+                  </select>
+                  <p class="field-error" id="error-booking-time" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="adult-count">大人人數 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="number" id="adult-count" name="adultCount" min="1" max="12" value="2" required>
+                  <p class="field-error" id="error-adult-count" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="pet-count">同行毛孩數量 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="number" id="pet-count" name="petCount" min="0" max="6" value="1" required>
+                  <p class="field-error" id="error-pet-count" role="alert"></p>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label for="pet-size">毛孩體型／種類 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="pet-size" name="petSize" required>
+                    <option value="">請選擇同行毛孩體型</option>
+                    <option value="小型犬（10kg 以下）">小型犬（10kg 以下）</option>
+                    <option value="中型犬（10–25kg）">中型犬（10–25kg）</option>
+                    <option value="大型犬（25kg 以上）">大型犬（25kg 以上）</option>
+                    <option value="貓咪（推車／外出籠）">貓咪（推車／外出籠）</option>
+                    <option value="多隻不同體型同行">多隻不同體型同行</option>
+                    <option value="本次未帶毛孩（純享美食與看毛孩）">本次未帶毛孩（純享美食與看毛孩）</option>
+                  </select>
+                  <p class="field-error" id="error-pet-size" role="alert"></p>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label for="seat-zone">希望座位區 <span class="required-mark" aria-hidden="true">*</span></label>
+                  <select id="seat-zone" name="seatZone" required>
+                    <option value="">請選擇偏好的座位區域</option>
+                    <option value="A 區｜陽光落地窗共融區（室內）">A 區｜陽光落地窗共融區（室內）</option>
+                    <option value="B 區｜貓咪與小型犬靜謐角（室內半隔間）">B 區｜貓咪與小型犬靜謐角（室內半隔間）</option>
+                    <option value="C 區｜綠意微風庭院席（戶外遮雨棚）">C 區｜綠意微風庭院席（戶外遮雨棚）</option>
+                  </select>
+                  <p class="field-error" id="error-seat-zone" role="alert"></p>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label for="booking-notes">特殊備註（選填）</label>
+                  <textarea
+                    id="booking-notes"
+                    name="bookingNotes"
+                    rows="3"
+                    placeholder="例如：毛孩生日想預訂杯子蛋糕、攜帶大型寵物推車需較寬桌距、食物過敏備註等"
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg btn-block">產生預約需求摘要</button>
+              </div>
+            </form>
+
+            <!-- 預約需求摘要確認卡（送出後顯示，全部欄位以 textContent 安全渲染） -->
+            <section class="summary-card" id="booking-summary" hidden aria-live="polite" aria-labelledby="summary-title">
+              <div class="summary-header">
+                <span class="summary-icon" aria-hidden="true">✓</span>
+                <div>
+                  <p class="summary-eyebrow">預約需求已整理完成</p>
+                  <h3 id="summary-title" class="card-title">預約需求摘要確認卡</h3>
+                </div>
+              </div>
+
+              <p class="summary-notice" role="note">
+                此為純前端靜態展示版本，不會將資料傳送至後端伺服器或資料庫。請複製下方預約訊息，直接貼至官方 LINE（@maohaibistro-demo）由店員為您確認保留座位。
+              </p>
+
+              <dl class="summary-list">
+                <div class="summary-row">
+                  <dt>聯絡人稱呼</dt>
+                  <dd id="sum-name"></dd>
+                </div>
+                <div class="summary-row">
+                  <dt>聯絡電話 / LINE</dt>
+                  <dd id="sum-contact"></dd>
+                </div>
+                <div class="summary-row">
+                  <dt>預計日期與時段</dt>
+                  <dd id="sum-datetime"></dd>
+                </div>
+                <div class="summary-row">
+                  <dt>同行人數與毛孩</dt>
+                  <dd id="sum-party"></dd>
+                </div>
+                <div class="summary-row">
+                  <dt>希望座位區</dt>
+                  <dd id="sum-zone"></dd>
+                </div>
+                <div class="summary-row">
+                  <dt>特殊備註</dt>
+                  <dd id="sum-notes"></dd>
+                </div>
+              </dl>
+
+              <div class="summary-actions">
+                <button type="button" class="btn btn-primary" id="copy-booking-btn">一鍵複製預約訊息</button>
+                <button type="button" class="btn btn-secondary" id="edit-booking-btn">返回修改表單</button>
+              </div>
+              <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 2.7 Footer（頁尾） -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">毛孩食光 Bistro</p>
+        <p class="footer-info">週三至週日 09:30 – 18:30（週一、二公休）｜全區寵物友善・毛孩免低消</p>
+      </div>
+
+      <ul class="social-links" aria-label="社群連結">
+        <li>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="前往 Instagram（另開新視窗）">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="前往 Facebook（另開新視窗）">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://line.me/" target="_blank" rel="noopener noreferrer" aria-label="前往官方 LINE（另開新視窗）">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-disclaimer">本網站為課程練習與規格驅動開發展示作品｜頁面內門市地址、社群連結與預約功能皆為靜態展示示範。</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
